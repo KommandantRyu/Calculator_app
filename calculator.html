@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="calculator" role="application" aria-label="Scientific Calculator">
+      <div class="brand">activity</div>
+
+      <div class="display" aria-live="polite">
+        <div class="display-history" id="history"></div>
+        <div class="display-main" id="display">0</div>
+      </div>
+
+      <div class="keys" id="keys">
+        <button class="btn mode" data-val="Deg" type="button">Deg</button>
+        <button class="btn mode" data-val="Rad" type="button">Rad</button>
+        <button class="btn" data-val="x!" type="button">x!</button>
+        <button class="btn op" data-val="Inv" type="button">Inv</button>
+
+        <button class="btn" data-val="sin" type="button">sin</button>
+        <button class="btn" data-val="ln" type="button">ln</button>
+        <button class="btn" data-val="π" type="button">π</button>
+        <button class="btn" data-val="cos" type="button">cos</button>
+
+        <button class="btn" data-val="log" type="button">log</button>
+        <button class="btn" data-val="e" type="button">e</button>
+        <button class="btn" data-val="tan" type="button">tan</button>
+        <button class="btn" data-val="√" type="button">√</button>
+
+        <button class="btn" data-val="Ans" type="button">Ans</button>
+        <button class="btn" data-val="EXP" type="button">EXP</button>
+        <button class="btn" data-val="xʸ" type="button">xʸ</button>
+        <button class="btn" data-val="CE" type="button">CE</button>
+       
+         <button class="btn" data-val="(" type="button">(</button>
+        <button class="btn" data-val=")" type="button">)</button>
+        <button class="btn" data-val="^" type="button">^</button>
+        <button class="btn" data-val="!" type="button">!</button>
+       
+
+        <button class="btn" data-val="7" type="button">7</button>
+        <button class="btn" data-val="8" type="button">8</button>
+        <button class="btn" data-val="9" type="button">9</button>
+        <button class="btn op" data-val="÷" type="button">÷</button>
+
+        <button class="btn" data-val="4" type="button">4</button>
+        <button class="btn" data-val="5" type="button">5</button>
+        <button class="btn" data-val="6" type="button">6</button>
+        <button class="btn op" data-val="×" type="button">×</button>
+
+        <button class="btn" data-val="1" type="button">1</button>
+        <button class="btn" data-val="2" type="button">2</button>
+        <button class="btn" data-val="3" type="button">3</button>
+        <button class="btn op" data-val="−" type="button">−</button>
+
+        <button class="btn" data-val="0" type="button">0</button>
+        <button class="btn" data-val="." type="button">.</button>
+         <button class="btn op equal" data-val="=" type="button">=</button>
+        <button class="btn op" data-val="+" type="button">+</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
